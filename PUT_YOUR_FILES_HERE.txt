@@ -1,0 +1,2 @@
+Drop any files you want to share into this folder.
+The server auto-refreshes every 10 seconds, so they'll appear automatically.
